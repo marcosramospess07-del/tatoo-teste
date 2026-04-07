@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="InkGreen Tattoo Studio. Especialista em Blackwork, Fineline e Realismo. Biossegurança e precisão em cada traço. Faça seu orçamento online!">
+    <title>Morais tatoo - Estúdio de Tatuagem</title>
+    <!-- Importando a fonte Oswald do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barra de Progresso de Scroll -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress" id="scroll-progress"></div>
+    </div>
+
+    <!-- Cabeçalho e Menu de Navegação -->
+    <header>
+        <a href="#home" class="logo">
+            <img src="logotatoo.webp" alt="" class="logo-img">
+        </a>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">O Artista</a></li>
+                <li><a href="#galeria">Portfólio</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#faq">Dúvidas</a></li>
+                <li><a href="#cuidados">Cuidados</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Aba de Boas Vindas -->
+    <section id="home" class="hero hero-bg">
+        <div class="hero-content">
+            <h1>A sua ideia eternizada na pele</h1>
+            <p>Arte, biossegurança e precisão em cada traço.</p>
+            <a href="#contato" class="btn">Solicitar Orçamento</a>
+        </div>
+    </section>
+
+    <!-- Carrossel de Destaques -->
+    <section class="carousel-section fade-in">
+        <div class="carousel-container">
+            <div class="carousel-track" id="carousel-track">
+                <img src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=1200&q=80" alt="Tattoo 1" class="carousel-slide">
+                <img src="https://images.unsplash.com/photo-1611501271487-210046e275d3?auto=format&fit=crop&w=1200&q=80" alt="Tattoo 2" class="carousel-slide">
+                <img src="https://images.unsplash.com/photo-1590246814883-578aa4ec1cb0?auto=format&fit=crop&w=1200&q=80" alt="Tattoo 3" class="carousel-slide">
+                <img src="https://images.unsplash.com/photo-1621360841013-c76831f4fc66?auto=format&fit=crop&w=1200&q=80" alt="Tattoo 4" class="carousel-slide">
+                <img src="https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?auto=format&fit=crop&w=1200&q=80" alt="Tattoo 5" class="carousel-slide">
+            </div>
+            <button class="carousel-btn prev" id="carousel-prev" aria-label="Anterior">&#10094;</button>
+            <button class="carousel-btn next" id="carousel-next" aria-label="Próximo">&#10095;</button>
+            <div class="carousel-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+                <span class="dot" data-index="3"></span>
+                <span class="dot" data-index="4"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre o Artista -->
+    <section id="sobre" class="about fade-in">
+        <h2>Conheça o Artista</h2>
+        <div class="about-centered">
+            <div class="artist-photo-wrapper" id="open-artist-modal" title="Clique para expandir">
+                <img src="tatuador2.png" alt="Foto do Artista" class="artist-img-centered" loading="lazy">
+                <div class="zoom-overlay">
+                    <span>Ver Detalhes</span>
+                </div>
+            </div>
+            <h3 class="artist-name">Gustavo Morais</h3>
+            <p class="short-desc">Especialista em Blackwork, Fineline e Realismo. Focado em eternizar a sua história na pele com segurança, exclusividade e precisão em cada traço.</p>
+            <button class="btn btn-outline" id="btn-saiba-mais">Saiba Mais</button>
+        </div>
+    </section>
+
+    <!-- Seção Galeria de Imagens -->
+    <section id="galeria" class="gallery fade-in">
+        <h2>Meus Trabalhos</h2>
+        <div class="grid">
+            <!-- Substitua os 'src' abaixo pelos caminhos das fotos reais das suas tatuagens -->
+            <img src="tatto1.jpg" alt="Tattoo 1" class="gallery-img" loading="lazy" decoding="async">
+            <img src="tatoo8.jpg" alt="Tattoo 2" class="gallery-img" loading="lazy" decoding="async">
+            <img src="tatoo3.jpg" alt="Tattoo 3" class="gallery-img" loading="lazy" decoding="async">
+            <img src="tatoo4.jpg" alt="Tattoo 4" class="gallery-img" loading="lazy" decoding="async">
+            <img src="velhaak.jpg" alt="Tattoo 5" class="gallery-img" loading="lazy" decoding="async">
+            <img src="tatoo7.jpg" alt="Tattoo 6" class="gallery-img" loading="lazy" decoding="async">
+            
+            <!-- Imagens Extras (Ocultas inicialmente) -->
+            <img src="tatoo6.jpg" alt="Tattoo 7" class="gallery-img hidden-tattoo" loading="lazy" decoding="async">
+            <img src="tatto2.jpg" alt="Tattoo 8" class="gallery-img hidden-tattoo" loading="lazy" decoding="async">
+            <img src="tatoo10.jpg" alt="Tattoo 9" class="gallery-img hidden-tattoo" loading="lazy" decoding="async">
+        </div>
+        <div class="load-more-container">
+            <button id="load-more-btn" class="btn btn-outline">Ver mais tatuagens</button>
+        </div>
+    </section>
+
+    <!-- Seção de Depoimentos -->
+    <section id="depoimentos" class="testimonials fade-in">
+        <h2>O que dizem os clientes</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Excelente profissional! O traço do Gustavo é incrível, fineline super delicado e o estúdio é super limpo. Recomendo de olhos fechados."</p>
+                <span class="client-name">- Mariana Silva</span>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Fiz minha primeira tatuagem e estava muito nervoso, mas ele me passou muita segurança. Biossegurança nota 10, e a arte ficou melhor do que eu imaginava!"</p>
+                <span class="client-name">- Lucas Almeida</span>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Trabalho impecável no realismo! Muito atencioso desde o orçamento até as instruções de cicatrização. Com certeza voltarei para fazer mais."</p>
+                <span class="client-name">- Amanda Costa</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Perguntas Frequentes (FAQ) -->
+    <section id="faq" class="faq fade-in">
+        <h2>Dúvidas Frequentes</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">Qual a idade mínima para tatuar?</button>
+                <div class="faq-answer"><p>É necessário ter no mínimo 18 anos completos. Não realizo procedimentos em menores de idade, mesmo com autorização dos pais.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Como funciona a criação da arte?</button>
+                <div class="faq-answer"><p>Após o contato e envio das referências, conversamos sobre a ideia. O desenho final é apresentado no dia da sessão para garantirmos exclusividade e fazermos os últimos ajustes juntos.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Quais as formas de pagamento?</button>
+                <div class="faq-answer"><p>Aceitamos Pix, dinheiro e cartões de crédito/débito (com possibilidade de parcelamento dependendo do valor da sessão).</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Dói muito fazer tatuagem?</button>
+                <div class="faq-answer"><p>A dor varia de pessoa para pessoa e do local do corpo. No entanto, o processo costuma ser bem suportável e nosso estúdio é preparado para te deixar o mais confortável possível.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Segurança e Cuidados -->
+    <section id="cuidados" class="care fade-in">
+        <h2>Segurança e Cuidados</h2>
+        <div class="care-grid">
+            <div class="care-card">
+                <div class="care-icon">🛡️</div>
+                <h3>No Estúdio</h3>
+                <p>Agulhas e materiais 100% descartáveis, abertos na sua frente. Bancadas e equipamentos com barreiras de proteção trocadas a cada cliente para total segurança.</p>
+            </div>
+            <div class="care-card">
+                <div class="care-icon">📅</div>
+                <h3>Pré-Tattoo</h3>
+                <p>Mantenha a pele hidratada, beba bastante água e venha bem alimentado. Evite tomar sol direto na região nos dias anteriores à sua sessão.</p>
+            </div>
+            <div class="care-card">
+                <div class="care-icon">🩹</div>
+                <h3>Pós-Tattoo</h3>
+                <p>Lave com sabonete neutro e hidrate em camada fina. <strong>Nunca</strong> coce ou arranque casquinhas. Evite sol direto, piscina e mar por 15 dias.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aba de Contato -->
+    <section id="contato" class="contact fade-in">
+        <h2>Faça seu Orçamento</h2>
+        <div class="social-links">
+            <a href="https://wa.me/5511999999999" target="_blank" class="social-icon whatsapp-icon" title="Fale no WhatsApp" aria-label="Fale no WhatsApp">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12.01 2.002c-5.522 0-9.998 4.477-9.998 9.998 0 1.764.457 3.42 1.272 4.882L1.996 22l5.284-1.258c1.42.756 3.027 1.196 4.73 1.196 5.522 0 9.998-4.477 9.998-9.998 0-5.52-4.476-9.998-9.998-9.998zm0 18.328c-1.488 0-2.898-.383-4.137-1.066l-.296-.163-3.078.734.746-2.956-.18-.303c-.76-1.284-1.164-2.774-1.164-4.327 0-4.59 3.734-8.324 8.324-8.324 4.59 0 8.324 3.734 8.324 8.324 0 4.59-3.734 8.324-8.324 8.324zm4.566-6.22c-.25-.126-1.486-.733-1.716-.816-.23-.083-.398-.126-.566.126-.167.252-.647.816-.795.984-.148.168-.297.19-.547.064-.25-.126-1.06-.39-2.02-1.246-.747-.665-1.252-1.487-1.4-1.738-.148-.252-.016-.388.11-.513.113-.112.25-.292.375-.44.125-.148.167-.252.25-.42.083-.168.042-.315-.02-.44-.063-.126-.566-1.366-.776-1.87-.204-.492-.41-.425-.566-.433-.148-.007-.316-.007-.484-.007-.168 0-.442.063-.673.315-.23.252-.88 .86-.88 2.098 0 1.238.902 2.435 1.028 2.603.126.168 1.774 2.706 4.296 3.795 2.522 1.09 2.522.727 2.982.684.46-.042 1.486-.607 1.696-1.195.21-.588.21-1.09.148-1.195-.062-.105-.23-.168-.48-.293z"/></svg>
+            </a>
+            <a href="https://instagram.com/seu_instagram" target="_blank" class="social-icon instagram-icon" title="Siga no Instagram" aria-label="Siga no Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+        </div>
+        <p class="ou-divisor">ou preencha os dados abaixo para enviar via WhatsApp</p>
+
+        <form id="contactForm">
+            <input type="text" id="nome" placeholder="Seu Nome Completo" required>
+            <input type="email" id="email" placeholder="Seu E-mail" required>
+            <textarea id="ideia" placeholder="Conte a sua ideia (tamanho, estilo, local do corpo)..." required></textarea>
+            <button type="submit" class="btn">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section brand">
+                <a href="#home" class="logo">
+                    <img src="logotatoo.webp" alt="" class="logo-img">
+                </a>
+                <p>A sua ideia eternizada na pele com segurança, conforto e precisão em cada traço.</p>
+            </div>
+            
+            <div class="footer-section links">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">O Artista</a></li>
+                    <li><a href="#galeria">Portfólio</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="#faq">Dúvidas</a></li>
+                    <li><a href="#cuidados">Cuidados</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section socials">
+                <h3>Redes Sociais</h3>
+                <div class="footer-socials-icons">
+                    <a href="https://instagram.com/seu_instagram" target="_blank" class="footer-icon insta-footer-icon" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                    <a href="https://tiktok.com/@seu_tiktok" target="_blank" class="footer-icon tiktok-icon" aria-label="TikTok">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93v7.2c0 1.96-.5 3.96-1.74 5.46-1.24 1.49-3.27 2.47-5.33 2.6-2.05.12-4.14-.38-5.83-1.61-1.68-1.22-2.73-3.22-2.86-5.32-.13-2.09.43-4.19 1.74-5.8 1.29-1.6 3.32-2.58 5.37-2.65v4.14c-.6.04-1.21.2-1.73.54-.53.33-.94.8-1.22 1.34-.28.53-.41 1.15-.36 1.76.05.6.3 1.19.7 1.63.41.44.97.74 1.58.84.6.1 1.24.04 1.79-.22.56-.25 1.02-.68 1.33-1.22.3-.53.46-1.16.46-1.78V.02z"/></svg>
+                    </a>
+                    <a href="https://youtube.com/@seu_youtube" target="_blank" class="footer-icon youtube-icon" aria-label="YouTube">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M21.582,6.186c-0.23-0.86-0.908-1.538-1.768-1.768C18.254,4,12,4,12,4S5.746,4,4.186,4.418c-0.86,0.23-1.538,0.908-1.768,1.768C2,7.746,2,12,2,12s0,4.254,0.418,5.814c0.23,0.86,0.908,1.538,1.768,1.768C5.746,20,12,20,12,20s6.254,0,7.814-0.418c0.86-0.23,1.538-0.908,1.768-1.768C22,16.254,22,12,22,12S22,7.746,21.582,6.186z M10,15.464V8.536L16,12L10,15.464z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 InkGreen Tattoo Studio. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/5511999999999" target="_blank" class="floating-whatsapp" title="Fale conosco no WhatsApp" aria-label="Fale conosco no WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12.01 2.002c-5.522 0-9.998 4.477-9.998 9.998 0 1.764.457 3.42 1.272 4.882L1.996 22l5.284-1.258c1.42.756 3.027 1.196 4.73 1.196 5.522 0 9.998-4.477 9.998-9.998 0-5.52-4.476-9.998-9.998-9.998zm0 18.328c-1.488 0-2.898-.383-4.137-1.066l-.296-.163-3.078.734.746-2.956-.18-.303c-.76-1.284-1.164-2.774-1.164-4.327 0-4.59 3.734-8.324 8.324-8.324 4.59 0 8.324 3.734 8.324 8.324 0 4.59-3.734 8.324-8.324 8.324zm4.566-6.22c-.25-.126-1.486-.733-1.716-.816-.23-.083-.398-.126-.566.126-.167.252-.647.816-.795.984-.148.168-.297.19-.547.064-.25-.126-1.06-.39-2.02-1.246-.747-.665-1.252-1.487-1.4-1.738-.148-.252-.016-.388.11-.513.113-.112.25-.292.375-.44.125-.148.167-.252.25-.42.083-.168.042-.315-.02-.44-.063-.126-.566-1.366-.776-1.87-.204-.492-.41-.425-.566-.433-.148-.007-.316-.007-.484-.007-.168 0-.442.063-.673.315-.23.252-.88 .86-.88 2.098 0 1.238.902 2.435 1.028 2.603.126.168 1.774 2.706 4.296 3.795 2.522 1.09 2.522.727 2.982.684.46-.042 1.486-.607 1.696-1.195.21-.588.21-1.09.148-1.195-.062-.105-.23-.168-.48-.293z"/></svg>
+    </a>
+
+    <!-- Botão Voltar ao Topo -->
+    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">&#8593;</a>
+
+    <!-- Modal Completo do Artista -->
+    <div id="artist-modal" class="lightbox">
+        <span class="close-lightbox" id="close-artist-modal">&times;</span>
+        <div class="artist-modal-box">
+            <div class="artist-modal-left">
+                <img src="tatuador2.png" alt="Foto do Artista">
+            </div>
+            <div class="artist-modal-right">
+                <h3 class="artist-name">Gustavo Morais</h3>
+                <div class="specialties">
+                    <span>Blackwork</span>
+                    <span>Fineline</span>
+                    <span>Realismo</span>
+                    <span>Lettering</span>
+                </div>
+                <p>Com anos de experiência no mundo da tatuagem, meu foco é entregar artes exclusivas que contem a sua história. Nosso estúdio é preparado para te oferecer o máximo de conforto, higiene e segurança durante a sua sessão.</p>
+                
+                <div class="modal-cert">
+                    <h4>Certificação em Biossegurança</h4>
+                    <div class="cert-frame">
+                        <img src="certificadogusta.png" alt="Certificado do Artista" class="cert-img">
+                    </div>
+                </div>
+                
+                <a href="#contato" class="btn" id="modal-agendar-btn">Agendar Sessão</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Estrutura do Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img id="lightbox-img" src="" alt="Tattoo Ampliada">
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Impede o recarregamento da página ao clicar no botão
+
+            // Pega os valores preenchidos no formulário
+            const nome = document.getElementById('nome').value;
+            const email = document.getElementById('email').value;
+            const ideia = document.getElementById('ideia').value;
+
+            // Monta a mensagem que será enviada
+            const telefone = "5511999999999"; // SUBSTITUA PELO SEU NÚMERO DE WHATSAPP AQUI
+            const mensagem = `Olá! Meu nome é *${nome}*.\nMeu E-mail: ${email}\n\nGostaria de fazer um orçamento com a seguinte ideia:\n${ideia}`;
+            
+            // Codifica o texto para o formato de URL aceito pelo WhatsApp
+            const url = `https://wa.me/${telefone}?text=${encodeURIComponent(mensagem)}`;
+            
+            // Abre o WhatsApp Web ou o App do celular em uma nova aba
+            window.open(url, '_blank');
+        });
+
+        // Lógica do Lightbox da Galeria
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        // Agora selecionamos tanto as imagens da galeria quanto a imagem do certificado
+        const zoomableImages = document.querySelectorAll('.gallery-img, .cert-img');
+
+        zoomableImages.forEach(img => {
+            img.addEventListener('click', function() {
+                lightbox.classList.add('active'); // Mostra o fundo escuro
+                lightboxImg.src = this.src;       // Copia a imagem clicada para o tamanho grande
+            });
+        });
+
+        lightbox.addEventListener('click', function(e) {
+            if (e.target !== lightboxImg) {
+                lightbox.classList.remove('active'); // Fecha ao clicar fora ou no "X"
+            }
+        });
+
+    // Lógica do botão "Ver mais tatuagens"
+    const loadMoreBtn = document.getElementById('load-more-btn');
+    const hiddenTattoos = document.querySelectorAll('.hidden-tattoo');
+
+    if (loadMoreBtn) {
+        loadMoreBtn.addEventListener('click', function() {
+            hiddenTattoos.forEach(img => {
+                img.classList.remove('hidden-tattoo'); // Mostra as imagens
+            });
+            loadMoreBtn.style.display = 'none'; // Esconde o botão após carregar tudo
+        });
+    }
+
+    // Lógica do Modal do Artista
+    const artistModal = document.getElementById('artist-modal');
+    const openArtistBtn1 = document.getElementById('open-artist-modal');
+    const openArtistBtn2 = document.getElementById('btn-saiba-mais');
+    const closeArtistBtn = document.getElementById('close-artist-modal');
+    const modalAgendarBtn = document.getElementById('modal-agendar-btn');
+
+    function openArtist() { artistModal.classList.add('active'); }
+    function closeArtist() { artistModal.classList.remove('active'); }
+
+    openArtistBtn1.addEventListener('click', openArtist);
+    openArtistBtn2.addEventListener('click', openArtist);
+    closeArtistBtn.addEventListener('click', closeArtist);
+    modalAgendarBtn.addEventListener('click', closeArtist); // Fecha o modal ao clicar em agendar
+
+    artistModal.addEventListener('click', function(e) {
+        if (e.target === artistModal) closeArtist();
+    });
+
+        // Fecha o lightbox apertando a tecla ESC
+        document.addEventListener('keydown', function(e) {
+            if (e.key === "Escape") {
+                if (lightbox.classList.contains('active')) {
+                    lightbox.classList.remove('active'); // Fecha a foto ampliada primeiro
+                } else if (artistModal.classList.contains('active')) {
+                    artistModal.classList.remove('active'); // Se não houver foto, fecha o modal do artista
+                }
+            }
+        });
+
+        // Lógica de Animação de Scroll (Fade-in)
+        const fadeElements = document.querySelectorAll('.fade-in');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target); // Deixa de observar para animar apenas na primeira vez
+                }
+            });
+        }, { threshold: 0.15 }); // Dispara a animação quando 15% da seção estiver visível
+
+        fadeElements.forEach(element => {
+            observer.observe(element);
+        });
+
+        // Lógica do Menu Hambúrguer (Mobile)
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+        const navLinks = document.querySelectorAll('#nav-menu ul li a');
+
+        mobileMenu.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Fecha o menu automaticamente ao clicar em um dos links
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Lógica do Carrossel
+        const track = document.getElementById('carousel-track');
+        const slides = document.querySelectorAll('.carousel-slide');
+        const btnPrev = document.getElementById('carousel-prev');
+        const btnNext = document.getElementById('carousel-next');
+        const dots = document.querySelectorAll('.dot');
+        let currentIndex = 0;
+        let carouselInterval;
+
+        function updateCarousel() {
+            track.style.transform = `translateX(-${currentIndex * 100}%)`;
+            
+            // Atualiza a cor das bolinhas
+            dots.forEach(dot => dot.classList.remove('active'));
+            dots[currentIndex].classList.add('active');
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex === slides.length - 1) ? 0 : currentIndex + 1;
+            updateCarousel();
+        }
+
+        function prevSlide() {
+            currentIndex = (currentIndex === 0) ? slides.length - 1 : currentIndex - 1;
+            updateCarousel();
+        }
+
+        function resetAutoPlay() {
+            clearInterval(carouselInterval);
+            carouselInterval = setInterval(nextSlide, 4000);
+        }
+
+        btnNext.addEventListener('click', () => {
+            nextSlide();
+            resetAutoPlay();
+        });
+
+        btnPrev.addEventListener('click', () => {
+            prevSlide();
+            resetAutoPlay();
+        });
+
+        dots.forEach(dot => {
+            dot.addEventListener('click', (e) => {
+                currentIndex = parseInt(e.target.getAttribute('data-index'));
+                updateCarousel();
+                resetAutoPlay();
+            });
+        });
+
+        // Inicia o carrossel a primeira vez
+        carouselInterval = setInterval(nextSlide, 4000);
+
+        // Lógicas Extras de One-Page (Progresso, Menu Ativo e Voltar ao Topo)
+        const scrollProgress = document.getElementById('scroll-progress');
+        const backToTop = document.getElementById('back-to-top');
+        const sections = document.querySelectorAll('section');
+        const desktopNavLinks = document.querySelectorAll('nav ul li a');
+        const header = document.querySelector('header');
+
+        window.addEventListener('scroll', () => {
+            // 1. Barra de Progresso
+            const scrollTop = document.documentElement.scrollTop;
+            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrollPercentage = (scrollTop / scrollHeight) * 100;
+            scrollProgress.style.width = scrollPercentage + '%';
+
+            // Barra de Navegação Transparente
+            if (scrollTop > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+
+            // 2. Botão Voltar ao Topo
+            if (scrollTop > 500) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+
+            // 3. Menu Ativo (ScrollSpy)
+            let currentSection = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollTop >= (sectionTop - 120)) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            desktopNavLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${currentSection}`) link.classList.add('active');
+            });
+        });
+
+        // Lógica do FAQ (Acordeão animado)
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                faqItems.forEach(otherItem => {
+                    otherItem.classList.remove('active');
+                    otherItem.querySelector('.faq-answer').style.maxHeight = null;
+                });
+                if (!isActive) {
+                    item.classList.add('active');
+                    const answer = item.querySelector('.faq-answer');
+                    answer.style.maxHeight = answer.scrollHeight + "px";
+                }
+            });
+        });
+    </script>
+</body>
+</html>
